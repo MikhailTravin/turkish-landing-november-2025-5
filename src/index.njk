@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+	<title>Главная страница</title>
+	{% include 'blocks/head.njk' %}
+</head>
+
+<body class="preload mp">
+	<div class="main-wrapper-outer">
+		{% include 'blocks/header.njk' %}
+		<main class="main">
+
+			<div class="block-intro">
+				<div class="container">
+					<div class="block-intro__content">
+						<img src="img/image4.webp" alt="" class="block-intro__bg1">
+						<img src="img/image2.webp" alt="" class="block-intro__pic2">
+						<img src="img/image9.webp" alt="" class="block-intro__pic9">
+						<div class="block-intro__body">
+							<div class="block-intro__item">
+								<h1 class="title1">
+									<img src="img/image1.webp" alt="">
+									<span>Сезон чудес<br> в школе «Диалог»!</span>
+								</h1>
+								<h2 class="title2">
+									<span>2 уровня</span> турецкого в группе по цене ОДНОГО + разговорный клуб!
+								</h2>
+								<div class="block-intro__text">
+									Только до 8 декабря!
+								</div>
+								<div class="block-intro__image">
+									<img src="img/image3.webp" alt="">
+								</div>
+								<p>
+									От первых фраз до свободного общения. Без зубрёжки, с живой практикой, в группе с
+									носителем языка
+								</p>
+							</div>
+							<a href="#" data-popup="#cons" class="btn">ЗАБРОНИРОВАТЬ ВОЗМОЖНОСТЬ</a>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="block-timer">
+				<div class="container">
+					<div class="block-timer__content">
+						<img loading="lazy" src="img/image5.webp" alt="" class="block-timer__bg1">
+						<img src="img/image6.webp" alt="" class="block-timer__pic1">
+						<img src="img/image7.webp" alt="" class="block-timer__pic2">
+						<img src="img/image10.webp" alt="" class="block-timer__pic3">
+						<img src="img/image11.webp" alt="" class="block-timer__pic4">
+						<img src="img/image12.webp" alt="" class="block-timer__pic5">
+						<img src="img/image13.webp" alt="" class="block-timer__pic6">
+						<div class="block-timer__circle"></div>
+						<div class="block-timer__body">
+							<div class="block-timer__title">
+								До окончания акции осталось:
+							</div>
+							<div class="block-timer__items">
+								<div class="time-count" data-target-date="Dec 8 2025 00:00:00">
+									<div class="time-count__content">
+										<div class="time-count__item time-count__days">
+											<div class="time-count__val">00</div>
+											<div class="time-count__text">дни</div>
+										</div>
+										<div class="time-count__sep">
+											<svg width="8" height="23" viewBox="0 0 8 23" fill="none"
+												xmlns="http://www.w3.org/2000/svg">
+												<path
+													d="M3.92838 6.972C2.97638 6.972 2.16437 6.65 1.49237 6.006C0.820374 5.334 0.484375 4.494 0.484375 3.486C0.484375 2.422 0.820374 1.582 1.49237 0.966C2.16437 0.322 2.97638 0 3.92838 0C4.88037 0 5.69237 0.322 6.36437 0.966C7.03637 1.582 7.37238 2.422 7.37238 3.486C7.37238 4.494 7.03637 5.334 6.36437 6.006C5.69237 6.65 4.88037 6.972 3.92838 6.972ZM3.92838 22.974C2.97638 22.974 2.16437 22.652 1.49237 22.008C0.820374 21.336 0.484375 20.496 0.484375 19.488C0.484375 18.424 0.820374 17.584 1.49237 16.968C2.16437 16.324 2.97638 16.002 3.92838 16.002C4.88037 16.002 5.69237 16.324 6.36437 16.968C7.03637 17.584 7.37238 18.424 7.37238 19.488C7.37238 20.496 7.03637 21.336 6.36437 22.008C5.69237 22.652 4.88037 22.974 3.92838 22.974Z"
+													fill="white" />
+											</svg>
+										</div>
+										<div class="time-count__item time-count__hours">
+											<div class="time-count__val ">00</div>
+											<div class="time-count__text">часы</div>
+										</div>
+										<div class="time-count__sep">
+											<svg width="8" height="23" viewBox="0 0 8 23" fill="none"
+												xmlns="http://www.w3.org/2000/svg">
+												<path
+													d="M3.92838 6.972C2.97638 6.972 2.16437 6.65 1.49237 6.006C0.820374 5.334 0.484375 4.494 0.484375 3.486C0.484375 2.422 0.820374 1.582 1.49237 0.966C2.16437 0.322 2.97638 0 3.92838 0C4.88037 0 5.69237 0.322 6.36437 0.966C7.03637 1.582 7.37238 2.422 7.37238 3.486C7.37238 4.494 7.03637 5.334 6.36437 6.006C5.69237 6.65 4.88037 6.972 3.92838 6.972ZM3.92838 22.974C2.97638 22.974 2.16437 22.652 1.49237 22.008C0.820374 21.336 0.484375 20.496 0.484375 19.488C0.484375 18.424 0.820374 17.584 1.49237 16.968C2.16437 16.324 2.97638 16.002 3.92838 16.002C4.88037 16.002 5.69237 16.324 6.36437 16.968C7.03637 17.584 7.37238 18.424 7.37238 19.488C7.37238 20.496 7.03637 21.336 6.36437 22.008C5.69237 22.652 4.88037 22.974 3.92838 22.974Z"
+													fill="white" />
+											</svg>
+										</div>
+										<div class="time-count__item time-count__minutes">
+											<div class="time-count__val">00</div>
+											<div class="time-count__text">минуты</div>
+										</div>
+									</div>
+								</div>
+								<img loading="lazy" src="img/icon/arrow1.svg" alt="" class="block-timer__arrow1">
+								<img loading="lazy" src="img/icon/arrow5.svg" alt="" class="block-timer__arrow2">
+								<a href="#" data-popup="#cons" class="btn">ЗАБРОНИРОВАТЬ ВОЗМОЖНОСТЬ</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="block-benefits">
+				<div class="container">
+					<div class="block-benefits__content">
+						<img loading="lazy" src="img/image14.webp" alt="" class="block-benefits__pic1">
+						<img loading="lazy" src="img/image15.webp" alt="" class="block-benefits__pic2">
+						<div class="block-benefits__top">
+							<div class="block-benefits__column">
+								<img loading="lazy" src="img/image16.webp" alt="" class="block-benefits__pic4">
+								<div class="block-benefits__item">
+									<div class="block-benefits__number">
+										<svg width="14" height="29" viewBox="0 0 14 29" fill="none"
+											xmlns="http://www.w3.org/2000/svg">
+											<path
+												d="M5.35714 28.8461V2.92582L8.85988 6.30494H0V0H13.5165V28.8461H5.35714Z"
+												fill="#3035C3" />
+										</svg>
+									</div>
+									<div class="block-benefits__title">
+										<span>Удобный график</span>
+										успейте присоединиться и
+										выбрать самое комфортное время
+									</div>
+								</div>
+								<img loading="lazy" src="img/icon/arrow2.svg" alt="" class="block-benefits__arrow1">
+							</div>
+							<div class="block-benefits__column">
+								<div class="block-benefits__item">
+									<div class="block-benefits__number">
+										<svg width="25" height="30" viewBox="0 0 25 30" fill="none"
+											xmlns="http://www.w3.org/2000/svg">
+											<path
+												d="M1.67297 29.423V24.3132L12.4697 14.217C13.2389 13.5027 13.8021 12.8709 14.1592 12.3214C14.5438 11.772 14.7911 11.2775 14.901 10.8379C15.0383 10.3709 15.107 9.94504 15.107 9.56043C15.107 8.62636 14.7911 7.89834 14.1592 7.37637C13.5548 6.85439 12.6345 6.5934 11.3982 6.5934C10.3543 6.5934 9.379 6.82692 8.47241 7.29395C7.56582 7.76098 6.82406 8.46153 6.24714 9.39559L0.189453 6.01648C1.26088 4.20329 2.81308 2.74725 4.84604 1.64835C6.879 0.54945 9.31032 0 12.14 0C14.3653 0 16.3158 0.357142 17.9916 1.07143C19.6674 1.78571 20.9724 2.80219 21.9065 4.12087C22.868 5.43955 23.3488 6.99175 23.3488 8.77746C23.3488 9.71153 23.2251 10.6456 22.9779 11.5797C22.7306 12.4862 22.2499 13.4615 21.5356 14.5055C20.8488 15.522 19.8185 16.6621 18.4449 17.9258L9.87351 25.8379L8.51362 22.9533H24.1317V29.423H1.67297Z"
+												fill="#3035C3" />
+										</svg>
+									</div>
+									<div class="block-benefits__title">
+										<span>Возможность выбрать</span>
+										выбрать мини-группу или группу обычного формата
+									</div>
+								</div>
+								<img loading="lazy" src="img/icon/arrow3.svg" alt="" class="block-benefits__arrow2">
+							</div>
+							<div class="block-benefits__column">
+								<img loading="lazy" src="img/image16.webp" alt="" class="block-benefits__pic3">
+								<div class="block-benefits__item">
+									<div class="block-benefits__number">
+										<svg width="25" height="30" viewBox="0 0 25 30" fill="none"
+											xmlns="http://www.w3.org/2000/svg">
+											<path
+												d="M11.491 29.423C9.48551 29.423 7.48002 29.1758 5.47453 28.6813C3.49651 28.1868 1.76574 27.4862 0.282227 26.5796L3.24926 20.4395C4.4031 21.2088 5.68057 21.7994 7.08167 22.2115C8.51024 22.6236 9.8976 22.8296 11.2438 22.8296C12.6448 22.8296 13.7575 22.5687 14.5817 22.0467C15.4058 21.5247 15.8179 20.7829 15.8179 19.8214C15.8179 18.9698 15.4745 18.2967 14.7877 17.8022C14.1009 17.2802 12.9745 17.0192 11.4086 17.0192H7.98826V11.8681L15.7355 3.50274L16.5185 6.30494H1.76574V0H22.6174V5.10988L14.8701 13.4753L10.8729 11.2088H13.0981C16.697 11.2088 19.4168 12.0192 21.2575 13.6401C23.1256 15.2335 24.0597 17.2939 24.0597 19.8214C24.0597 21.4698 23.6064 23.0219 22.6998 24.478C21.8207 25.934 20.4608 27.1291 18.6201 28.0632C16.7795 28.9697 14.4031 29.423 11.491 29.423Z"
+												fill="#3035C3" />
+										</svg>
+									</div>
+									<div class="block-benefits__title">
+										<span>Бесплатный доступ</span> к
+										онлайн-порталу с материалами
+									</div>
+								</div>
+								<img loading="lazy" src="img/icon/arrow4.svg" alt="" class="block-benefits__arrow3">
+							</div>
+							<div class="block-benefits__column">
+								<div class="block-benefits__item">
+									<div class="block-benefits__number">
+										<svg width="28" height="28" viewBox="0 0 28 28" fill="none"
+											xmlns="http://www.w3.org/2000/svg">
+											<path
+												d="M0 23.3241V18.0082L12.9395 0H21.3873L8.81867 18.0082L4.94505 16.8544H27.4862V23.3241H0ZM15.2472 28.8461V23.3241L15.4945 16.8544V11.9505H23.2005V28.8461H15.2472Z"
+												fill="#3035C3" />
+										</svg>
+									</div>
+									<div class="block-benefits__title">
+										<span>Чат для поддержки,</span> мотивации, общения
+									</div>
+								</div>
+								<img loading="lazy" src="img/icon/arrow6.svg" alt="" class="block-benefits__arrow4">
+							</div>
+							<div class="block-benefits__column">
+								<img loading="lazy" src="img/image16.webp" alt="" class="block-benefits__pic5">
+								<div class="block-benefits__item">
+									<div class="block-benefits__number">
+										<svg width="24" height="30" viewBox="0 0 24 30" fill="none"
+											xmlns="http://www.w3.org/2000/svg">
+											<path
+												d="M11.1676 29.4231C9.18956 29.4231 7.1978 29.1758 5.19231 28.6813C3.18681 28.1868 1.45604 27.4863 0 26.5797L2.92582 20.4396C4.10714 21.2088 5.38462 21.7995 6.75824 22.2115C8.15934 22.6236 9.5467 22.8297 10.9203 22.8297C12.294 22.8297 13.4066 22.5687 14.2582 22.0467C15.1099 21.4973 15.5357 20.7418 15.5357 19.7802C15.5357 19.2033 15.3709 18.6951 15.0412 18.2555C14.7115 17.7885 14.1484 17.4451 13.3516 17.2253C12.5549 16.978 11.4148 16.8544 9.93132 16.8544H2.10165L3.54396 0H21.9231V6.30494H6.42857L10.5907 2.71978L9.64286 14.0934L5.48077 10.5082H11.8681C14.7253 10.5082 17.0192 10.9203 18.75 11.7445C20.4808 12.5412 21.7445 13.6264 22.5412 15C23.3379 16.3462 23.7363 17.8709 23.7363 19.5742C23.7363 21.2775 23.283 22.8846 22.3764 24.3956C21.4973 25.8791 20.1374 27.0879 18.2967 28.022C16.456 28.956 14.0797 29.4231 11.1676 29.4231Z"
+												fill="#3035C4" />
+										</svg>
+									</div>
+									<div class="block-benefits__title">
+										<span>Посещайте разговорный клуб,</span> чтобы практиковаться в теплой компании
+										с носителем
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="block-benefits__bottom">
+							<div class="block-benefits__text">
+								<p>
+									Жмите на кнопку и бронируйте свое место в группе, чтобы уже совсем скоро отправиться
+									в мир увлекательного и простого изучения прекрасного турецкого!
+								</p>
+								<img loading="lazy" src="img/icon/icon1.svg" alt="">
+							</div>
+							<a href="#" data-popup="#cons" class="btn">ЗАБРОНИРОВАТЬ МЕСТО В ГРУППЕ </a>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="events">
+				<div class="container">
+					<div class="events__top">
+						<div class="events__title">
+							<h2 class="title2">
+								Ближайший <span>старт групп</span>
+							</h2>
+							<div class="events__online">
+								<img loading="lazy" src="img/icon/online.svg" alt="">
+								<span>Онлайн</span>
+							</div>
+						</div>
+						<div class="events__bottom">
+							<div class="events__online">
+								<img loading="lazy" src="img/icon/online.svg" alt="">
+								<span>Онлайн</span>
+							</div>
+							<button data-showmore-buttons type="button" class="events__more">
+								<span data-showmore-button>
+									Показать все
+									<img src="img/icon/arrow-2.svg" alt="">
+								</span>
+								<span data-collapse-button>
+									Свернуть все
+									<img src="img/icon/arrow-2.svg" alt="">
+								</span>
+							</button>
+						</div>
+					</div>
+					<div class="events__body">
+						<div class="events__showmore">
+							<div data-showmore class="events__showmore-content">
+								<div data-showmore-content class="events__column">
+									<img loading="lazy" src="img/image17.webp" alt="" class="events__pic1">
+									<div class="events__item item-events">
+										<div class="item-events__left">
+											<div class="item-events__images">
+												<div class="item-events__image">
+													<img loading="lazy" src="img/flag.webp" alt="">
+												</div>
+												<div class="item-events__desc">
+													<div class="item-events__items">
+														<span style="background-color: #f5bcb9;">Вебинар</span>
+														<div class="item-events__name">А1+</div>
+													</div>
+													<div class="item-events__data">
+														<img loading="lazy" src="img/icon/calendar.svg" alt="">
+														<span>
+															8 октября 2024
+															<br>
+															(вт-пт 10:00-11:30)
+														</span>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="item-events__right">
+											<div class="item-events__text">
+												<div class="item-events__title">
+													“Турецкий язык для начинающих”
+												</div>
+												<div class="item-events__subtitle">2 раза в неделю</div>
+											</div>
+											<div class="item-events__buttons">
+												<a href="#" data-popup="#cons" class="btn">Записаться</a>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div data-showmore-content class="events__column">
+									<img loading="lazy" src="img/image17.webp" alt="" class="events__pic1">
+									<div class="events__item item-events">
+										<div class="item-events__left">
+											<div class="item-events__images">
+												<div class="item-events__image">
+													<img loading="lazy" src="img/flag.webp" alt="">
+												</div>
+												<div class="item-events__desc">
+													<div class="item-events__items">
+														<span style="background-color: #cacbf2;">Старт группы</span>
+														<div class="item-events__name">А1+</div>
+													</div>
+													<div class="item-events__data">
+														<img loading="lazy" src="img/icon/calendar.svg" alt="">
+														<span>
+															8 октября 2024
+															<br>
+															(вт-пт 10:00-11:30)
+														</span>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="item-events__right">
+											<div class="item-events__text">
+												<div class="item-events__title">
+													“Турецкий язык для начинающих”
+												</div>
+												<div class="item-events__subtitle">2 раза в неделю</div>
+											</div>
+											<div class="item-events__buttons">
+												<a href="#" data-popup="#cons" class="btn">Записаться</a>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div data-showmore-content class="events__column">
+									<div class="events__item item-events">
+										<div class="item-events__left">
+											<div class="item-events__images">
+												<div class="item-events__image">
+													<img loading="lazy" src="img/flag.webp" alt="">
+												</div>
+												<div class="item-events__desc">
+													<div class="item-events__items">
+														<span style="background-color: #f5bcb9;">Вебинар</span>
+														<div class="item-events__name">А1+</div>
+													</div>
+													<div class="item-events__data">
+														<img loading="lazy" src="img/icon/calendar.svg" alt="">
+														<span>
+															8 октября 2024
+															<br>
+															(вт-пт 10:00-11:30)
+														</span>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="item-events__right">
+											<div class="item-events__text">
+												<div class="item-events__title">
+													“Турецкий язык для начинающих”
+												</div>
+												<div class="item-events__subtitle">2 раза в неделю</div>
+											</div>
+											<div class="item-events__buttons">
+												<a href="#" data-popup="#cons" class="btn">Записаться</a>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div data-showmore-content class="events__column">
+									<div class="events__item item-events">
+										<div class="item-events__left">
+											<div class="item-events__images">
+												<div class="item-events__image">
+													<img loading="lazy" src="img/flag.webp" alt="">
+												</div>
+												<div class="item-events__desc">
+													<div class="item-events__items">
+														<span style="background-color: #cacbf2;">Старт группы</span>
+														<div class="item-events__name">А1+</div>
+													</div>
+													<div class="item-events__data">
+														<img loading="lazy" src="img/icon/calendar.svg" alt="">
+														<span>
+															8 октября 2024
+															<br>
+															(вт-пт 10:00-11:30)
+														</span>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="item-events__right">
+											<div class="item-events__text">
+												<div class="item-events__title">
+													“Турецкий язык для начинающих”
+												</div>
+												<div class="item-events__subtitle">2 раза в неделю</div>
+											</div>
+											<div class="item-events__buttons">
+												<a href="#" data-popup="#cons" class="btn">Записаться</a>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="offer-block">
+				<div class="container">
+					<h2 class="title2"><span>6 встреч</span> — и вы перестанете неметь перед турками</h2>
+					<div class="offer-block__content">
+						<div class="offer-block__titles">
+							<div class="offer-block__top">
+								<div class="offer-block__top-title">
+									<span>Вы подарили себе 2 уровня турецкого</span> Мы дарим вам смелость говорить
+								</div>
+								<div class="offer-block__presents">
+									<div class="offer-block__present">
+										<img loading="lazy" src="img/present-programs.webp" alt="">
+										<div class="offer-block__presents-text">
+											<span>Приятный бонус</span>
+											от школы "Диалог"
+										</div>
+									</div>
+									<div class="offer-block__present-text">6 встреч в подарок</div>
+								</div>
+							</div>
+							<div class="offer-block__title">
+								Разговорный клуб <span>с носителем языка</span></div>
+						</div>
+						<div class="offer-block__body">
+							<div class="offer-block__desc">
+								<div class="offer-block__image">
+									<img loading="lazy" src="img/offer-block.webp" alt="">
+								</div>
+								<div class="offer-block__items">
+									<img loading="lazy" src="img/image1.webp" alt="" class="offer-block__pic1">
+									<div class="offer-block__item">
+										<div class="offer-block__text">Что происходит на встречах:</div>
+										<ul>
+											<li>
+												Говорите с носителем турецкого — без страха и оценок
+											</li>
+											<li>Диалоги на темы из жизни, викторины, ролевые игры </li>
+											<li>
+												Получаете слова и темы заранее — готовитесь и приходите с уверенностью 
+											</li>
+											<li>
+												Ошибаетесь, исправляетесь, говорите снова — так ломается языковой барьер
+											</li>
+										</ul>
+									</div>
+									<span>Это живое общение, где ошибаться — нормально, а молчать — невозможно</span>
+								</div>
+							</div>
+							<div class="offer-block__buttons">
+								<div class="offer-block-bottom">
+									<div class="offer-block-bottom__title">
+										Обычная стоимость клуба <span>4 000 ₽.</span>
+									</div>
+									<div class="offer-block-bottom__title">
+										При записи на А1+А2 до 8 декабря <span>- Ваш новогодний подарок</span>
+									</div>
+								</div>
+								<a href="#" data-popup="#cons" class="offer-block__button btn">Записаться на курс</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div style="background: #f9fafc;" class="block-timer">
+				<div class="container">
+					<div class="block-timer__content">
+						<img loading="lazy" src="img/image5.webp" alt="" class="block-timer__bg1">
+						<img src="img/image6.webp" alt="" class="block-timer__pic1">
+						<img src="img/image7.webp" alt="" class="block-timer__pic2">
+						<img src="img/image10.webp" alt="" class="block-timer__pic3">
+						<img src="img/image11.webp" alt="" class="block-timer__pic4">
+						<img src="img/image12.webp" alt="" class="block-timer__pic5">
+						<img src="img/image13.webp" alt="" class="block-timer__pic6">
+						<div class="block-timer__circle"></div>
+						<div class="block-timer__body">
+							<div class="block-timer__title">
+								До окончания акции осталось:
+							</div>
+							<div class="block-timer__items">
+								<div class="time-count" data-target-date="Dec 8 2025 00:00:00">
+									<div class="time-count__content">
+										<div class="time-count__item time-count__days">
+											<div class="time-count__val">00</div>
+											<div class="time-count__text">дни</div>
+										</div>
+										<div class="time-count__sep">
+											<svg width="8" height="23" viewBox="0 0 8 23" fill="none"
+												xmlns="http://www.w3.org/2000/svg">
+												<path
+													d="M3.92838 6.972C2.97638 6.972 2.16437 6.65 1.49237 6.006C0.820374 5.334 0.484375 4.494 0.484375 3.486C0.484375 2.422 0.820374 1.582 1.49237 0.966C2.16437 0.322 2.97638 0 3.92838 0C4.88037 0 5.69237 0.322 6.36437 0.966C7.03637 1.582 7.37238 2.422 7.37238 3.486C7.37238 4.494 7.03637 5.334 6.36437 6.006C5.69237 6.65 4.88037 6.972 3.92838 6.972ZM3.92838 22.974C2.97638 22.974 2.16437 22.652 1.49237 22.008C0.820374 21.336 0.484375 20.496 0.484375 19.488C0.484375 18.424 0.820374 17.584 1.49237 16.968C2.16437 16.324 2.97638 16.002 3.92838 16.002C4.88037 16.002 5.69237 16.324 6.36437 16.968C7.03637 17.584 7.37238 18.424 7.37238 19.488C7.37238 20.496 7.03637 21.336 6.36437 22.008C5.69237 22.652 4.88037 22.974 3.92838 22.974Z"
+													fill="white" />
+											</svg>
+										</div>
+										<div class="time-count__item time-count__hours">
+											<div class="time-count__val ">00</div>
+											<div class="time-count__text">часы</div>
+										</div>
+										<div class="time-count__sep">
+											<svg width="8" height="23" viewBox="0 0 8 23" fill="none"
+												xmlns="http://www.w3.org/2000/svg">
+												<path
+													d="M3.92838 6.972C2.97638 6.972 2.16437 6.65 1.49237 6.006C0.820374 5.334 0.484375 4.494 0.484375 3.486C0.484375 2.422 0.820374 1.582 1.49237 0.966C2.16437 0.322 2.97638 0 3.92838 0C4.88037 0 5.69237 0.322 6.36437 0.966C7.03637 1.582 7.37238 2.422 7.37238 3.486C7.37238 4.494 7.03637 5.334 6.36437 6.006C5.69237 6.65 4.88037 6.972 3.92838 6.972ZM3.92838 22.974C2.97638 22.974 2.16437 22.652 1.49237 22.008C0.820374 21.336 0.484375 20.496 0.484375 19.488C0.484375 18.424 0.820374 17.584 1.49237 16.968C2.16437 16.324 2.97638 16.002 3.92838 16.002C4.88037 16.002 5.69237 16.324 6.36437 16.968C7.03637 17.584 7.37238 18.424 7.37238 19.488C7.37238 20.496 7.03637 21.336 6.36437 22.008C5.69237 22.652 4.88037 22.974 3.92838 22.974Z"
+													fill="white" />
+											</svg>
+										</div>
+										<div class="time-count__item time-count__minutes">
+											<div class="time-count__val">00</div>
+											<div class="time-count__text">минуты</div>
+										</div>
+									</div>
+								</div>
+								<img loading="lazy" src="img/icon/arrow1.svg" alt="" class="block-timer__arrow1">
+								<img loading="lazy" src="img/icon/arrow5.svg" alt="" class="block-timer__arrow2">
+								<a href="#" data-popup="#cons" class="btn">ЗАБРОНИРОВАТЬ ВОЗМОЖНОСТЬ</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+		</main>
+		{% include 'blocks/footer.njk' %}
+	</div>
+	<div id="cons" aria-hidden="true" class="popup popup-form">
+		<div class="popup__wrapper">
+			<div class="popup__content">
+				<button data-close type="button" class="popup__close">
+					<svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<path
+							d="M1.22578 13.8248L0.175781 12.7748L5.95078 6.9998L0.175781 1.2248L1.22578 0.174805L7.00078 5.9498L12.7758 0.174805L13.8258 1.2248L8.05078 6.9998L13.8258 12.7748L12.7758 13.8248L7.00078 8.0498L1.22578 13.8248Z"
+							fill="#676B78" />
+					</svg>
+				</button>
+				<div class="popup-form popup-form1 popup-form2">
+					<a href="#" class="popup-form__logo">
+						<img loading="lazy" src="img/icon/logo-mob.svg" alt="">
+					</a>
+					<form action="#" class="popup-form__form">
+						<div class="popup-form__top">
+							<div class="popup-form__title">
+								Забрать пакет
+							</div>
+						</div>
+						<div class="popup-form__inputs">
+							<input autocomplete="off" type="text" name="form[]" placeholder="Ирина">
+							<input data-required="email" autocomplete="off" type="text" name="form[]"
+								placeholder="test@mail.ru">
+							<input autocomplete="off" type="text" name="form[]" placeholder="+90 (999) 999-99-99">
+						</div>
+						<div class="checkbox">
+							<input data-required id="c_2" class="checkbox__input" type="checkbox" value="2"
+								name="form[2]">
+							<label for="c_2" class="checkbox__label">
+								<span class="checkbox__icon">
+									<img src="img/icon/check.svg" alt="">
+								</span>
+								<span class="checkbox__text">
+									Соглашаюсь на обработку моих персональных данных в соответствии с <a
+										href="#">условиями</a>
+								</span>
+							</label>
+						</div>
+						<button type="submit" class="btn">Отправить</button>
+					</form>
+				</div>
+			</div>
+		</div>
+	</div>
+	{% include 'blocks/scripts.njk' %}
+</body>
+
+</html>

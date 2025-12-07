@@ -1,0 +1,139 @@
+body {
+  color: var(--theme-color-text-common);
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 120%;
+  .lock & {
+    overflow: hidden;
+  }
+}
+
+input,
+button,
+textarea {
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+fieldset,
+fieldset legend {
+  margin: 0;
+  border: none;
+  padding: 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  outline: none;
+  color: currentcolor;
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #e6514a;
+  border-radius: 30px;
+  min-height: 55px;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 125%;
+  text-align: center;
+  color: #fff;
+  padding: 5px 10px;
+  transition: opacity 0.3s;
+  &:hover {
+    opacity: 0.8;
+  }
+  &.blue {
+    background-color: #3035c3;
+  }
+  @media (max-width: 768px) {
+    font-size: 14px;
+    min-height: 51px;
+  }
+}
+
+.title1 {
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 120%;
+  position: relative;
+  img {
+    position: absolute;
+    left: 36px;
+    top: -12px;
+    height: 56px;
+    width: auto;
+    @media (max-width: 992px) {
+      left: 0;
+    }
+    @media (max-width: 768px) {
+      height: 32px;
+      top: -15px;
+    }
+  }
+  span {
+    text-shadow:
+      -2px -2px 0 white,
+      0 -2px 0 white,
+      2px -2px 0 white,
+      -2px 0 0 white,
+      2px 0 0 white,
+      -2px 2px 0 white,
+      0 2px 0 white,
+      2px 2px 0 white;
+  }
+  @media (max-width: 992px) {
+    font-size: 56px;
+  }
+  @media (max-width: 768px) {
+    font-size: 32px;
+  }
+}
+
+.title2, h2 {
+  font-weight: 700;
+  font-size: 42px;
+  line-height: 120%;
+  span {
+    font-size: 48px;
+    font-family: "SegoePrint", sans-serif;
+    font-weight: 700;
+    color: var(--theme-color-accent);
+    @media (max-width: 992px) {
+      font-size: 36px;
+    }
+    @media (max-width: 768px) {
+      font-size: 24px;
+    }
+  }
+  @media (max-width: 992px) {
+    font-size: 36px;
+  }
+  @media (max-width: 768px) {
+    font-size: 24px;
+    margin: 0px 0px 20px 0px;
+  }
+}
+
+.title3 {
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 140%;
+  span {
+    font-family: "SegoePrint", sans-serif;
+    color: var(--theme-color-accent);
+  }
+  @media (max-width: 768px) {
+    font-size: 28px;
+  }
+  @media (max-width: 480px) {
+    font-size: 20px;
+  }
+}
